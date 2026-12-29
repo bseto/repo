@@ -1,0 +1,402 @@
+{
+  "game": "R.E.P.O. v0.5.x (Windows Steam)",
+  "checked": "2026-12-28",
+  "packages": [
+    {
+      "package": "BepInEx-BepInExPack",
+      "version": "5.4.2305",
+      "url": "https://thunderstore.io/package/download/BepInEx/BepInExPack/5.4.2305/",
+      "page": "https://thunderstore.io/c/repo/p/BepInEx/BepInExPack/",
+      "sha256": "F99B6302B6BDCA5BAB26F275C261CCA448B29BBAC34EAA5CBEBB42C4246FB244",
+      "entries": [
+        {
+          "source": "BepInExPack/.doorstop_version",
+          "destination": ".doorstop_version",
+          "size": 5
+        },
+        {
+          "source": "BepInExPack/BepInEx/config/BepInEx.cfg",
+          "destination": "BepInEx/config/BepInEx.cfg",
+          "size": 5537
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/0Harmony.dll",
+          "destination": "BepInEx/core/0Harmony.dll",
+          "size": 204800
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/0Harmony.xml",
+          "destination": "BepInEx/core/0Harmony.xml",
+          "size": 267107
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/0Harmony20.dll",
+          "destination": "BepInEx/core/0Harmony20.dll",
+          "size": 112640
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/BepInEx.dll",
+          "destination": "BepInEx/core/BepInEx.dll",
+          "size": 128512
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/BepInEx.Harmony.dll",
+          "destination": "BepInEx/core/BepInEx.Harmony.dll",
+          "size": 6656
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/BepInEx.Harmony.xml",
+          "destination": "BepInEx/core/BepInEx.Harmony.xml",
+          "size": 4056
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/BepInEx.Preloader.dll",
+          "destination": "BepInEx/core/BepInEx.Preloader.dll",
+          "size": 43008
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/BepInEx.Preloader.xml",
+          "destination": "BepInEx/core/BepInEx.Preloader.xml",
+          "size": 7964
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/BepInEx.xml",
+          "destination": "BepInEx/core/BepInEx.xml",
+          "size": 89835
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/HarmonyXInterop.dll",
+          "destination": "BepInEx/core/HarmonyXInterop.dll",
+          "size": 23552
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/Mono.Cecil.dll",
+          "destination": "BepInEx/core/Mono.Cecil.dll",
+          "size": 339456
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/Mono.Cecil.Mdb.dll",
+          "destination": "BepInEx/core/Mono.Cecil.Mdb.dll",
+          "size": 43008
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/Mono.Cecil.Pdb.dll",
+          "destination": "BepInEx/core/Mono.Cecil.Pdb.dll",
+          "size": 86528
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/Mono.Cecil.Rocks.dll",
+          "destination": "BepInEx/core/Mono.Cecil.Rocks.dll",
+          "size": 27648
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/MonoMod.RuntimeDetour.dll",
+          "destination": "BepInEx/core/MonoMod.RuntimeDetour.dll",
+          "size": 105984
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/MonoMod.RuntimeDetour.xml",
+          "destination": "BepInEx/core/MonoMod.RuntimeDetour.xml",
+          "size": 9414
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/MonoMod.Utils.dll",
+          "destination": "BepInEx/core/MonoMod.Utils.dll",
+          "size": 187904
+        },
+        {
+          "source": "BepInExPack/BepInEx/core/MonoMod.Utils.xml",
+          "destination": "BepInEx/core/MonoMod.Utils.xml",
+          "size": 78973
+        },
+        {
+          "source": "BepInExPack/doorstop_config.ini",
+          "destination": "doorstop_config.ini",
+          "size": 1460
+        },
+        {
+          "source": "BepInExPack/winhttp.dll",
+          "destination": "winhttp.dll",
+          "size": 26112
+        }
+      ],
+      "dependencies": [],
+      "group": "core",
+      "archive_size": 669238
+    },
+    {
+      "package": "Zehs-REPOLib",
+      "version": "4.5.3",
+      "url": "https://thunderstore.io/package/download/Zehs/REPOLib/4.5.3/",
+      "page": "https://thunderstore.io/c/repo/p/Zehs/REPOLib/",
+      "sha256": "329E8D6E38710949C3637D96C754151699F10AE69B8A75961C3D07DB9CB6BB81",
+      "entries": [
+        {
+          "source": "plugins/REPOLib.dll",
+          "destination": "BepInEx/plugins/Zehs-REPOLib/REPOLib.dll",
+          "size": 153600
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "group": "core",
+      "archive_size": 160790
+    },
+    {
+      "package": "Zehs-ExtractionPointConfirmButton",
+      "version": "1.2.0",
+      "url": "https://thunderstore.io/package/download/Zehs/ExtractionPointConfirmButton/1.2.0/",
+      "page": "https://thunderstore.io/c/repo/p/Zehs/ExtractionPointConfirmButton/",
+      "sha256": "BDCB4A7555D0F3C761BDDDAB1E0DFA72E4F2708DA68B713827629225565203D7",
+      "entries": [
+        {
+          "source": "com.github.zehsteam.ExtractionPointConfirmButton.dll",
+          "destination": "BepInEx/plugins/Zehs-ExtractionPointConfirmButton/com.github.zehsteam.ExtractionPointConfirmButton.dll",
+          "size": 30208
+        },
+        {
+          "source": "extractionpointconfirmbutton_assets",
+          "destination": "BepInEx/plugins/Zehs-ExtractionPointConfirmButton/extractionpointconfirmbutton_assets",
+          "size": 458857
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2304",
+        "Zehs-REPOLib-3.0.0"
+      ],
+      "group": "core",
+      "archive_size": 577695
+    },
+    {
+      "package": "flipf17-DeadTTS",
+      "version": "1.1.1",
+      "url": "https://thunderstore.io/package/download/flipf17/DeadTTS/1.1.1/",
+      "page": "https://thunderstore.io/c/repo/p/flipf17/DeadTTS/",
+      "sha256": "B1FE591742D56FA01CAFD846B075678710A0CE2BD6E7C57E074136B21D2544A4",
+      "entries": [
+        {
+          "source": "REPO-DeadTTS.dll",
+          "destination": "BepInEx/plugins/flipf17-DeadTTS/REPO-DeadTTS.dll",
+          "size": 27136
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+      ],
+      "group": "core",
+      "archive_size": 74203
+    },
+    {
+      "package": "Jettcodey-MoreShopItems_Updated",
+      "version": "4.4.0",
+      "url": "https://thunderstore.io/package/download/Jettcodey/MoreShopItems_Updated/4.4.0/",
+      "page": "https://thunderstore.io/c/repo/p/Jettcodey/MoreShopItems_Updated/",
+      "sha256": "7DDFA154434B44D58A2427A70CCFB604AA4489CAEF44C6BDAE422498A2BCDBDF",
+      "entries": [
+        {
+          "source": "MoreShopItems.dll",
+          "destination": "BepInEx/plugins/Jettcodey-MoreShopItems_Updated/MoreShopItems.dll",
+          "size": 77824
+        },
+        {
+          "source": "moreshopitems_assets.file",
+          "destination": "BepInEx/plugins/Jettcodey-MoreShopItems_Updated/moreshopitems_assets.file",
+          "size": 2226407
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305",
+        "HeroHanex-NoItemSpawnLimit-1.0.9",
+        "REPOModding-REPOConfig-1.4.0"
+      ],
+      "group": "core",
+      "archive_size": 2382984
+    },
+    {
+      "package": "HeroHanex-NoItemSpawnLimit",
+      "version": "1.0.9",
+      "url": "https://thunderstore.io/package/download/HeroHanex/NoItemSpawnLimit/1.0.9/",
+      "page": "https://thunderstore.io/c/repo/p/HeroHanex/NoItemSpawnLimit/",
+      "sha256": "B7D6DB6B9406D56F8AFCEC6EBAB9984850766522DAE14F139D9F59C6928D30B6",
+      "entries": [
+        {
+          "source": "NoItemSpawnLimit.dll",
+          "destination": "BepInEx/plugins/HeroHanex-NoItemSpawnLimit/NoItemSpawnLimit.dll",
+          "size": 26112
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+      ],
+      "group": "core",
+      "archive_size": 27461
+    },
+    {
+      "package": "REPOModding-REPOConfig",
+      "version": "1.4.0",
+      "url": "https://thunderstore.io/package/download/REPOModding/REPOConfig/1.4.0/",
+      "page": "https://thunderstore.io/c/repo/p/REPOModding/REPOConfig/",
+      "sha256": "145302DBD61F2505C3A55681CF176847B5FC4133059323DAA23AD92BF062C063",
+      "entries": [
+        {
+          "source": "REPOConfig.dll",
+          "destination": "BepInEx/plugins/REPOModding-REPOConfig/REPOConfig.dll",
+          "size": 31744
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305",
+        "REPOModding-MenuLib-2.7.0"
+      ],
+      "group": "core",
+      "archive_size": 93056
+    },
+    {
+      "package": "REPOModding-MenuLib",
+      "version": "2.7.0",
+      "url": "https://thunderstore.io/package/download/REPOModding/MenuLib/2.7.0/",
+      "page": "https://thunderstore.io/c/repo/p/REPOModding/MenuLib/",
+      "sha256": "FC949C0FE58307008825881C09F610B074B429CF92E32AFF7CBB1DA6519555B8",
+      "entries": [
+        {
+          "source": "MenuLib.dll",
+          "destination": "BepInEx/plugins/REPOModding-MenuLib/MenuLib.dll",
+          "size": 60928
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "group": "core",
+      "archive_size": 93755
+    },
+    {
+      "package": "cn_xc-MorePlayersSimple",
+      "version": "1.2.10",
+      "url": "https://thunderstore.io/package/download/cn_xc/MorePlayersSimple/1.2.10/",
+      "page": "https://thunderstore.io/c/repo/p/cn_xc/MorePlayersSimple/",
+      "sha256": "BBFBC09EA25F4AAA71FDEE03CB2D92480E54F1E6E1AB1D57EB70512592E76115",
+      "entries": [
+        {
+          "source": "plugins/MorePlayersSimple.dll",
+          "destination": "BepInEx/plugins/cn_xc-MorePlayersSimple/MorePlayersSimple.dll",
+          "size": 14336
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+      ],
+      "group": "core",
+      "archive_size": 130631
+    },
+    {
+      "package": "Zichen-LateJoinNow",
+      "version": "1.1.2",
+      "url": "https://thunderstore.io/package/download/Zichen/LateJoinNow/1.1.2/",
+      "page": "https://thunderstore.io/c/repo/p/Zichen/LateJoinNow/",
+      "sha256": "FC9F328D21FB694C9D986194FF593AF0C3235BC4B248771F185B831182B94551",
+      "entries": [
+        {
+          "source": "Zichen-LateJoinNow-1.1.2.dll",
+          "destination": "BepInEx/plugins/Zichen-LateJoinNow/Zichen-LateJoinNow-1.1.2.dll",
+          "size": 133632
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+      ],
+      "group": "core",
+      "archive_size": 258063
+    },
+    {
+      "package": "Yuckers-Unique_Potions",
+      "version": "0.7.4",
+      "url": "https://thunderstore.io/package/download/Yuckers/Unique_Potions/0.7.4/",
+      "page": "https://thunderstore.io/c/repo/p/Yuckers/Unique_Potions/",
+      "sha256": "0AAD9D548EB0A3F9DE96642A794980281F1F46F372E187CE66DEDA51FCEBDBC1",
+      "entries": [
+        {
+          "source": "uniquepotions",
+          "destination": "BepInEx/plugins/Yuckers-Unique_Potions/uniquepotions",
+          "size": 4784724
+        },
+        {
+          "source": "UniquePotions.dll",
+          "destination": "BepInEx/plugins/Yuckers-Unique_Potions/UniquePotions.dll",
+          "size": 37888
+        }
+      ],
+      "dependencies": [
+        "Zehs-REPOLib-2.0.1",
+        "Lunoid-REPO_Alchemy-1.0.0"
+      ],
+      "group": "potions",
+      "archive_size": 4931638
+    },
+    {
+      "package": "Lunoid-REPO_Alchemy",
+      "version": "1.2.2",
+      "url": "https://thunderstore.io/package/download/Lunoid/REPO_Alchemy/1.2.2/",
+      "page": "https://thunderstore.io/c/repo/p/Lunoid/REPO_Alchemy/",
+      "sha256": "A93FC9FBB4EA262D6B6F9FC39841D49719FA556400680DBBF1F389B1FD32DAC2",
+      "entries": [
+        {
+          "source": "repoalchemy",
+          "destination": "BepInEx/plugins/Lunoid-REPO_Alchemy/repoalchemy",
+          "size": 1993526
+        },
+        {
+          "source": "REPOAlchemy.dll",
+          "destination": "BepInEx/plugins/Lunoid-REPO_Alchemy/REPOAlchemy.dll",
+          "size": 39936
+        }
+      ],
+      "dependencies": [
+        "Kistras-CustomDiscoverStateLib-1.0.0",
+        "Zehs-REPOLib-2.0.1"
+      ],
+      "group": "potions",
+      "archive_size": 2157684
+    },
+    {
+      "package": "Kistras-CustomDiscoverStateLib",
+      "version": "1.0.3",
+      "url": "https://thunderstore.io/package/download/Kistras/CustomDiscoverStateLib/1.0.3/",
+      "page": "https://thunderstore.io/c/repo/p/Kistras/CustomDiscoverStateLib/",
+      "sha256": "451B20D0844F97F2E32703A5617CADA4CA1FF4AEE101DDBC1332F0BE99DC5C42",
+      "entries": [
+        {
+          "source": "Kistras-CustomDiscoverStateLib.dll",
+          "destination": "BepInEx/plugins/Kistras-CustomDiscoverStateLib/Kistras-CustomDiscoverStateLib.dll",
+          "size": 9728
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "group": "potions",
+      "archive_size": 117740
+    },
+    {
+      "package": "Kuziletki-NoShopInflation",
+      "version": "1.0.0",
+      "url": "https://thunderstore.io/package/download/Kuziletki/NoShopInflation/1.0.0/",
+      "page": "https://thunderstore.io/c/repo/p/Kuziletki/NoShopInflation/",
+      "sha256": "24FD08F42D603B00E5791D4EDE99D322C318EB7B53812BAAD58C9878A1FE98B6",
+      "entries": [
+        {
+          "source": "NoShopInflation.dll",
+          "destination": "BepInEx/plugins/Kuziletki-NoShopInflation/NoShopInflation.dll",
+          "size": 9216
+        }
+      ],
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ],
+      "group": "price",
+      "archive_size": 14751
+    }
+  ],
+  "installer_revision": 2
+}
